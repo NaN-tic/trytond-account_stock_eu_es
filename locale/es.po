@@ -150,3 +150,15 @@ msgstr "Cancelar"
 msgctxt "wizard_button:account.stock.eu.intrastat.update,start,update:"
 msgid "Update"
 msgstr "Actualizar"
+
+msgctxt "model:account.configuration.intrastat,string:"
+msgid "Account Configuration Intrastat"
+msgstr "Configuración de cuenta Intrastat"
+
+msgctxt "model:account.stock.eu.intrastat.update.start,string:"
+msgid "Account Stock Eu Intrastat Update Start"
+msgstr "Inicio de la actualización de Intrastat"
+
+msgctxt "model:stock.configuration-account.tax,string:"
+msgid "Stock Configuration - Account Tax"
+msgstr "Configuración de stock - Impuestos"
